@@ -1,0 +1,59 @@
+{
+  "pistas": [
+    {
+      "tecla": "E",
+      "x": 764,
+      "y": 813,
+      "cor": [
+        205,
+        0,
+        199
+      ]
+    },
+    {
+      "tecla": "D",
+      "x": 895,
+      "y": 813,
+      "cor": [
+        0,
+        206,
+        0
+      ]
+    },
+    {
+      "tecla": "J",
+      "x": 1028,
+      "y": 813,
+      "cor": [
+        189,
+        0,
+        87
+      ]
+    },
+    {
+      "tecla": "K",
+      "x": 1160,
+      "y": 813,
+      "cor": [
+        99,
+        0,
+        205
+      ]
+    }
+  ],
+  "largura_faixa": 59,
+  "altura_faixa": 18,
+  "subir_faixa_px": 8,
+  "antecipacao_px": 2,
+  "atraso_ms": 0,
+  "tolerancia": 40,
+  "fracao_minima": 0.5,
+  "linhas_minimas": 2,
+  "confirmar_px": 0,
+  "segurar_min_ms": 40,
+  "segurar_max_ms": 3000,
+  "somente_com_roblox_em_foco": true,
+  "mostrar_caixinha": true,
+  "caixinha_x": 39,
+  "caixinha_y": 73
+}
